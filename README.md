@@ -2,6 +2,10 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python) ![MySQL](https://img.shields.io/badge/MySQL-8.0-orange?logo=mysql) ![PowerBI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi) ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
+## 📊 Dashboard Preview
+
+![Customer Behaviour Dashboard](dashboard.jpeg)
+
 ---
 
 ##  Overview
